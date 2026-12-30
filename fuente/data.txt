@@ -1,0 +1,539 @@
+## 👋 Saludos y cortesía
+Hola (formal)|Guten Tag|Grüß Gott|Grüezi|Hello
+Hola (a varias personas)|Guten Tag zusammen|Grüß Gott miteinander|Grüezi mitenand|Hello everyone
+Hola (informal)|Hallo|Servus|Hoi|Hi
+Buenos días|Guten Morgen|=|Guete Morge|Good morning
+Buenas tardes|Guten Tag|Grüß Gott|Grüezi|Good afternoon
+Buenas noches (al llegar)|Guten Abend|=|Guete Abig|Good evening
+Buenas noches (al ir a dormir)|Gute Nacht|=|Guet Nacht|Good night
+Adiós (formal)|Auf Wiedersehen|Auf Wiederschauen|Uf Widerluege|Goodbye
+Adiós, chao (informal)|Tschüss|Baba|Tschüss|Bye
+Hasta luego|Bis später|=|Bis spöter|See you later
+Hasta mañana|Bis morgen|=|Bis morn|See you tomorrow
+Por favor|Bitte|Bitte|Bitte|Please
+Gracias|Danke|=|Merci|Thank you
+Muchas gracias|Vielen Dank|=|Merci vilmal|Thank you very much
+De nada|Gern geschehen|Gerne|Gern gscheh|You're welcome
+Perdón, disculpe|Entschuldigung|=|Exgüsi|Excuse me#perdone disculpa permiso
+Lo siento|Es tut mir leid|=|Es tuet mer leid|I'm sorry
+¿Cómo está usted?|Wie geht es Ihnen?|Wie geht's Ihnen?|Wie gaht's Ihne?|How are you?
+¿Qué tal? (informal)|Wie geht's?|=|Wie gaht's?|How's it going?#como estas
+Bien, gracias. ¿Y usted?|Gut, danke. Und Ihnen?|=|Guet, danke. Und Ihne?|Fine, thanks. And you?
+Mucho gusto|Freut mich|=|Freut mi|Nice to meet you#encantado encantada
+¿Cómo se llama usted?|Wie heißen Sie?|=|Wie heissed Sie?|What is your name?
+Me llamo ...|Ich heiße ...|=|Ich heisse ...|My name is ...
+Soy de México|Ich komme aus Mexiko|=|Ich chume us Mexiko|I'm from Mexico
+Soy de España|Ich komme aus Spanien|=|Ich chume us Spanie|I'm from Spain
+¿De dónde es usted?|Woher kommen Sie?|=|Vo wo chömed Sie?|Where are you from?
+Estoy aquí de vacaciones|Ich bin im Urlaub hier|Ich bin auf Urlaub da|Ich bi i de Ferie da|I'm here on vacation
+Estoy aquí por trabajo|Ich bin beruflich hier|=|Ich bi gschäftlich da|I'm here on business
+Que tenga un buen día|Schönen Tag noch|=|En schöne Tag no|Have a nice day
+Buen fin de semana|Schönes Wochenende|=|Schöns Wuchenänd|Have a nice weekend
+¡Salud! (al brindar)|Prost!|=|Proscht!|Cheers!#brindis
+¡Salud! (al estornudar)|Gesundheit!|=|Gsundheit!|Bless you!#estornudo
+¡Felicidades!|Herzlichen Glückwunsch!|Herzlichen Glückwunsch!|Herzliche Glückwunsch!|Congratulations!
+¡Feliz cumpleaños!|Alles Gute zum Geburtstag!|=|Alles Gueti zum Geburtstag!|Happy birthday!
+¡Feliz Navidad!|Frohe Weihnachten!|=|Schöni Wiehnachte!|Merry Christmas!
+¡Feliz Año Nuevo!|Frohes neues Jahr!|Prosit Neujahr!|Es guets Neus!|Happy New Year!
+¡Buen viaje!|Gute Reise!|=|Gueti Reis!|Have a good trip!
+## 💬 Lo básico para entenderse
+Sí|Ja|=|Ja|Yes
+No|Nein|=|Nei|No
+Quizás|Vielleicht|=|Villicht|Maybe#tal vez
+De acuerdo|In Ordnung|Passt|Isch guet|All right#vale ok
+¿Habla español?|Sprechen Sie Spanisch?|=|Reded Sie Spanisch?|Do you speak Spanish?
+¿Habla inglés?|Sprechen Sie Englisch?|=|Reded Sie Änglisch?|Do you speak English?
+No hablo alemán|Ich spreche kein Deutsch|=|Ich rede kei Dütsch|I don't speak German
+Hablo solo un poco de alemán|Ich spreche nur ein bisschen Deutsch|Ich spreche nur ein bisserl Deutsch|Ich rede nur es bitzeli Dütsch|I only speak a little German
+¿Puede hablar en alemán estándar, por favor?|Können Sie bitte Hochdeutsch sprechen?|=|Chönd Sie bitte Hochdütsch rede?|Can you speak standard German, please?
+No entiendo|Ich verstehe nicht|=|Ich verstah nöd|I don't understand
+Entiendo|Ich verstehe|=|Ich verstah|I understand
+No lo sé|Ich weiß nicht|=|Ich weiss nöd|I don't know
+¿Puede repetirlo, por favor?|Können Sie das bitte wiederholen?|=|Chönd Sie das bitte widerhole?|Can you repeat that, please?
+Más despacio, por favor|Langsamer, bitte|=|Langsamer, bitte|More slowly, please
+¿Puede escribirlo?|Können Sie das aufschreiben?|=|Chönd Sie das ufschriibe?|Can you write it down?
+¿Qué significa esto?|Was bedeutet das?|=|Was bedütet das?|What does this mean?
+¿Cómo se dice ... en alemán?|Wie sagt man ... auf Deutsch?|=|Wie seit mer ... uf Dütsch?|How do you say ... in German?
+¿Puede ayudarme, por favor?|Können Sie mir bitte helfen?|=|Chönd Sie mir bitte hälfe?|Can you help me, please?
+Tengo una pregunta|Ich habe eine Frage|=|Ich han e Frag|I have a question
+Un momento, por favor|Einen Moment, bitte|=|En Momänt, bitte|One moment, please
+No hay problema|Kein Problem|=|Kes Problem|No problem
+Me gusta|Das gefällt mir|=|Das gfallt mer|I like it
+No me gusta|Das gefällt mir nicht|=|Das gfallt mer nöd|I don't like it
+Necesito ...|Ich brauche ...|=|Ich bruche ...|I need ...
+Quisiera ...|Ich möchte ...|Ich hätte gern ...|Ich hett gern ...|I would like ...#quiero querria
+Busco ...|Ich suche ...|=|Ich sueche ...|I'm looking for ...
+¿Puedo ...?|Darf ich ...?|=|Dörf ich ...?|May I ...?
+¿Está permitido hacer fotos?|Darf man hier fotografieren?|=|Dörf mer da fotografiere?|Is it allowed to take photos here?
+Tengo prisa|Ich habe es eilig|=|Ich bi im Stress|I'm in a hurry
+Estoy cansado / cansada|Ich bin müde|=|Ich bi müed|I'm tired
+Tengo hambre|Ich habe Hunger|=|Ich han Hunger|I'm hungry
+Tengo sed|Ich habe Durst|=|Ich han Durscht|I'm thirsty
+Tengo frío|Mir ist kalt|=|Mir isch chalt|I'm cold
+Tengo calor|Mir ist heiß|=|Mir isch heiss|I'm hot
+¿Qué?|Was?|=|Was?|What?
+¿Quién?|Wer?|=|Wer?|Who?
+¿Dónde?|Wo?|=|Wo?|Where?
+¿Cuándo?|Wann?|=|Wänn?|When?
+¿Por qué?|Warum?|=|Werum?|Why?
+¿Cómo?|Wie?|=|Wie?|How?
+¿Cuánto?|Wie viel?|=|Wie vil?|How much?
+## 🚨 Emergencias
+¡Ayuda!|Hilfe!|=|Hilfe!|Help!#socorro auxilio
+Es una emergencia|Es ist ein Notfall|=|Es isch en Notfall|It's an emergency
+¡Llame a la policía!|Rufen Sie die Polizei!|=|Rüefed Sie d Polizei!|Call the police!
+¡Llame a una ambulancia!|Rufen Sie einen Krankenwagen!|Rufen Sie die Rettung!|Rüefed Sie d Ambulanz!|Call an ambulance!
+¡Fuego!|Feuer!|=|Füür!|Fire!#incendio
+¡Al ladrón!|Haltet den Dieb!|=|Hebed de Dieb!|Stop, thief!#robo
+¡Cuidado!|Vorsicht!|Achtung!|Achtung!|Watch out!
+Déjeme en paz|Lassen Sie mich in Ruhe|=|Lönd Sie mich in Rueh|Leave me alone
+Me han robado|Ich wurde bestohlen|=|Ich bi bestole worde|I've been robbed
+He perdido mi pasaporte|Ich habe meinen Pass verloren|=|Ich han min Pass verlore|I've lost my passport
+He perdido mi cartera|Ich habe meine Brieftasche verloren|Ich habe meine Geldbörse verloren|Ich han mis Portemonnaie verlore|I've lost my wallet
+He perdido mi teléfono|Ich habe mein Handy verloren|=|Ich han mis Handy verlore|I've lost my phone
+Me he perdido|Ich habe mich verlaufen|=|Ich han mi verlaufe|I'm lost
+¿Dónde está la comisaría?|Wo ist die Polizeiwache?|Wo ist die Polizeiinspektion?|Wo isch de Polizeiposchte?|Where is the police station?
+Quiero poner una denuncia|Ich möchte Anzeige erstatten|=|Ich möcht en Azeig mache|I want to file a report
+Necesito un intérprete|Ich brauche einen Dolmetscher|=|Ich bruche en Dolmetscher|I need an interpreter
+Quiero llamar a mi consulado|Ich möchte mein Konsulat anrufen|=|Ich möcht mis Konsulat aalüte|I want to call my consulate#embajada
+Ha habido un accidente|Es gab einen Unfall|=|Es hät en Unfall gäh|There has been an accident
+Hay un herido|Es gibt einen Verletzten|=|Es hät en Verletzte|Someone is injured
+No respira|Er atmet nicht|=|Er schnuufet nöd|He is not breathing
+¿Puedo usar su teléfono?|Darf ich Ihr Telefon benutzen?|=|Dörf ich Ihres Telefon bruuche?|May I use your phone?
+## 🩺 Salud y farmacia
+Necesito un médico|Ich brauche einen Arzt|=|Ich bruche en Arzt|I need a doctor#doctor
+¿Dónde está el hospital?|Wo ist das Krankenhaus?|Wo ist das Spital?|Wo isch s Spital?|Where is the hospital?
+¿Dónde hay una farmacia?|Wo gibt es eine Apotheke?|=|Wo hät's en Apothek?|Where is there a pharmacy?
+¿Qué farmacia está de guardia?|Welche Apotheke hat Notdienst?|=|Weli Apothek hät Notfalldienscht?|Which pharmacy is on emergency duty?
+Consultorio médico|die Arztpraxis|die Ordination|d Arztpraxis|doctor's office
+Me encuentro mal|Mir geht es nicht gut|=|Mir gaht's nöd guet|I don't feel well
+Me duele aquí|Es tut hier weh|Es tut da weh|Es tuet da weh|It hurts here
+Me duele la cabeza|Ich habe Kopfschmerzen|Ich habe Kopfweh|Ich han Chopfweh|I have a headache
+Me duele el estómago|Ich habe Bauchschmerzen|Ich habe Bauchweh|Ich han Buuchweh|I have a stomach ache
+Me duele la garganta|Ich habe Halsschmerzen|Ich habe Halsweh|Ich han Halsweh|I have a sore throat
+Me duelen las muelas|Ich habe Zahnschmerzen|Ich habe Zahnweh|Ich han Zahweh|I have a toothache#dientes dentista
+Me duele la espalda|Ich habe Rückenschmerzen|Ich habe Kreuzweh|Ich han Ruggeweh|I have back pain
+Me duele el pecho|Ich habe Schmerzen in der Brust|=|Ich han Schmerze i de Bruscht|I have chest pain
+Tengo fiebre|Ich habe Fieber|=|Ich han Fieber|I have a fever
+Tengo tos|Ich habe Husten|=|Ich han Hueschte|I have a cough
+Estoy resfriado / resfriada|Ich bin erkältet|Ich bin verkühlt|Ich bi verchältet|I have a cold
+Tengo diarrea|Ich habe Durchfall|=|Ich han Durchfall|I have diarrhea
+He vomitado|Ich habe mich übergeben|=|Ich han müesse erbräche|I vomited
+Estoy mareado / mareada|Mir ist schwindelig|Mir ist schwindlig|Mir isch schwindlig|I feel dizzy
+Soy alérgico / alérgica a ...|Ich bin allergisch gegen ...|=|Ich bi allergisch uf ...|I'm allergic to ...
+Soy diabético|Ich bin Diabetiker|=|Ich bi Diabetiker|I'm diabetic
+Soy diabética|Ich bin Diabetikerin|=|Ich bi Diabetikerin|I'm diabetic
+Estoy embarazada|Ich bin schwanger|=|Ich bi schwanger|I'm pregnant
+Tomo este medicamento|Ich nehme dieses Medikament|=|Ich nime das Medikamänt|I take this medicine
+¿Tiene algo para el dolor?|Haben Sie etwas gegen Schmerzen?|=|Händ Sie öppis gäge Schmerze?|Do you have something for pain?
+¿Necesito receta?|Brauche ich ein Rezept?|=|Bruch ich es Rezept?|Do I need a prescription?
+¿Cuántas veces al día?|Wie oft am Tag?|=|Wie oft am Tag?|How many times a day?
+Tengo seguro médico|Ich habe eine Krankenversicherung|=|Ich han e Chrankeversicherig|I have health insurance
+Dentista|der Zahnarzt|=|de Zahnarzt|dentist
+Tiritas, curitas|das Pflaster|=|s Pfläschterli|band-aid
+Analgésico|das Schmerzmittel|=|s Schmerzmittel|painkiller#pastilla dolor
+Mascarilla|die Maske|=|d Maske|face mask
+Protector solar|die Sonnencreme|=|d Sunnecreme|sunscreen
+Compresas|die Binden|=|d Binde|sanitary pads#toallas higienicas
+Pañales|die Windeln|=|d Windle|diapers
+## 🧭 Direcciones y lugares
+¿Dónde está el baño?|Wo ist die Toilette?|Wo ist das WC?|Wo isch s WC?|Where is the bathroom?#aseo servicio lavabo
+¿Dónde está la estación?|Wo ist der Bahnhof?|=|Wo isch de Bahnhof?|Where is the train station?
+¿Dónde está ...?|Wo ist ...?|=|Wo isch ...?|Where is ...?
+¿Cómo llego al centro?|Wie komme ich ins Zentrum?|=|Wie chum ich is Zentrum?|How do I get to the center?
+¿Está lejos?|Ist es weit?|=|Isch es wiit?|Is it far?
+¿Se puede ir a pie?|Kann man zu Fuß gehen?|=|Cha mer z Fuess gah?|Can you walk there?
+¿Puede mostrármelo en el mapa?|Können Sie es mir auf der Karte zeigen?|=|Chönd Sie's mir uf de Charte zeige?|Can you show me on the map?
+A la izquierda|links|=|links|left
+A la derecha|rechts|=|rächts|right
+Todo recto|geradeaus|=|graduus|straight ahead#derecho
+Aquí|hier|da|da|here
+Allí|dort|=|det|there
+Cerca|in der Nähe|=|i de Nöchi|nearby
+Al lado de|neben|=|näb|next to
+Enfrente de|gegenüber|=|vis-à-vis|opposite
+Detrás|hinten|=|hine|behind
+Arriba|oben|=|obe|up
+Abajo|unten|=|une|down
+Entrada|der Eingang|=|de Iigang|entrance
+Salida|der Ausgang|=|de Uusgang|exit
+Calle|die Straße|=|d Strass|street
+Acera|der Bürgersteig|der Gehsteig|s Trottoir|sidewalk#banqueta vereda
+Plaza|der Platz|=|de Platz|square
+Banco|die Bank|=|d Bank|bank
+Oficina de correos|die Post|=|d Poscht|post office
+Iglesia|die Kirche|=|d Chile|church
+Museo|das Museum|=|s Museum|museum
+Castillo|die Burg|=|d Burg|castle
+Montaña|der Berg|=|de Berg|mountain
+Lago|der See|=|de See|lake
+Río|der Fluss|=|de Fluss|river
+Piscina|das Schwimmbad|=|d Badi|swimming pool#alberca
+Oficina de turismo|die Touristeninformation|=|s Tourismusbüro|tourist office
+Abierto|geöffnet|=|offe|open
+Cerrado|geschlossen|=|zue|closed
+¿A qué hora abre?|Wann öffnen Sie?|Wann sperren Sie auf?|Wänn mached Sie uf?|What time do you open?
+¿A qué hora cierra?|Wann schließen Sie?|Wann sperren Sie zu?|Wänn mached Sie zue?|What time do you close?
+## 🚆 Transporte
+Un billete a ..., por favor|Eine Fahrkarte nach ..., bitte|=|Es Billett uf ..., bitte|A ticket to ..., please#boleto
+Solo ida|einfache Fahrt|=|eifach|one way
+Ida y vuelta|hin und zurück|=|retour|round trip
+¿Cuánto cuesta el billete?|Was kostet die Fahrkarte?|=|Was choschtet s Billett?|How much is the ticket?#boleto
+¿Dónde puedo comprar un billete?|Wo kann ich eine Fahrkarte kaufen?|=|Wo chan ich es Billett chaufe?|Where can I buy a ticket?#boleto
+¿A qué hora sale el tren?|Wann fährt der Zug ab?|=|Wänn fahrt de Zug ab?|What time does the train leave?
+¿A qué hora llega?|Wann kommt er an?|=|Wänn chunnt er aa?|What time does it arrive?
+¿De qué andén sale?|Von welchem Gleis fährt er ab?|Von welchem Bahnsteig fährt er ab?|Uf welem Gleis fahrt er?|Which platform does it leave from?
+¿Este tren va a ...?|Fährt dieser Zug nach ...?|=|Fahrt de Zug uf ...?|Does this train go to ...?
+¿Tengo que hacer transbordo?|Muss ich umsteigen?|=|Mues ich umstiige?|Do I have to change trains?
+¿Está libre este asiento?|Ist dieser Platz frei?|=|Isch da no frei?|Is this seat free?
+El tren tiene retraso|Der Zug hat Verspätung|=|De Zug hät Verspötig|The train is delayed
+He perdido el tren|Ich habe den Zug verpasst|=|Ich han de Zug verpasst|I missed the train
+¿Me avisa cuándo bajar?|Sagen Sie mir, wann ich aussteigen muss?|=|Säged Sie mer, wänn ich mues usstiige?|Can you tell me when to get off?
+A esta dirección, por favor|Zu dieser Adresse, bitte|=|A die Adrässe, bitte|To this address, please#taxi
+Pare aquí, por favor|Halten Sie bitte hier|Bleiben Sie bitte da stehen|Halted Sie bitte da|Stop here, please
+Al aeropuerto, por favor|Zum Flughafen, bitte|=|A Flughafe, bitte|To the airport, please
+Tren|der Zug|=|de Zug|train
+Tranvía|die Straßenbahn|die Bim|s Tram|tram
+Autobús|der Bus|=|de Bus|bus#camion
+Metro|die U-Bahn|=|d U-Bahn|subway
+Taxi|das Taxi|=|s Taxi|taxi
+Teleférico|die Seilbahn|die Seilbahn|s Seilbähnli|cable car
+Barco|das Schiff|=|s Schiff|boat
+Avión|das Flugzeug|=|s Flugzüüg|airplane
+Bicicleta|das Fahrrad|das Radl|s Velo|bicycle
+Coche|das Auto|=|s Auto|car#carro auto
+Moto|das Motorrad|=|de Töff|motorcycle
+Parada|die Haltestelle|=|d Haltestell|stop
+Andén, vía|das Gleis|der Bahnsteig|s Perron|platform
+Horario|der Fahrplan|=|de Fahrplan|timetable
+Consigna|die Gepäckaufbewahrung|=|d Gepäckufbewahrig|luggage storage#equipaje
+Quiero alquilar un coche|Ich möchte ein Auto mieten|=|Ich möcht es Auto miete|I'd like to rent a car#rentar carro
+Licencia de conducir|der Führerschein|=|de Füehreruuswiis|driver's license#carnet
+Gasolinera|die Tankstelle|=|d Tankstell|gas station
+Lleno, por favor|Volltanken, bitte|=|Volltanke, bitte|Fill it up, please
+¿Dónde puedo aparcar?|Wo kann ich parken?|=|Wo chan ich parkiere?|Where can I park?#estacionar
+Autopista|die Autobahn|=|d Autobahn|highway
+Viñeta de autopista|die Autobahnvignette|das Autobahnpickerl|d Autobahnvignette|highway toll sticker#peaje
+Mi coche se ha averiado|Mein Auto hat eine Panne|=|Mis Auto hät e Panne|My car has broken down
+## 🏨 Hotel
+Tengo una reserva a nombre de ...|Ich habe eine Reservierung auf den Namen ...|=|Ich han e Reservation uf de Name ...|I have a reservation under the name ...
+¿Tiene habitaciones libres?|Haben Sie noch Zimmer frei?|=|Händ Sie no es Zimmer frei?|Do you have any rooms available?
+Una habitación individual|ein Einzelzimmer|=|es Einzelzimmer|a single room
+Una habitación doble|ein Doppelzimmer|=|es Doppelzimmer|a double room
+Para una noche|für eine Nacht|=|für ei Nacht|for one night
+Para dos noches|für zwei Nächte|=|für zwei Nächt|for two nights
+¿Cuánto cuesta por noche?|Was kostet es pro Nacht?|=|Was choschtet's pro Nacht?|How much is it per night?
+¿Está incluido el desayuno?|Ist das Frühstück inbegriffen?|=|Isch s Zmorge inbegriffe?|Is breakfast included?
+¿A qué hora es el desayuno?|Wann gibt es Frühstück?|=|Wänn git's Zmorge?|What time is breakfast?
+¿Cuál es la contraseña del wifi?|Wie ist das WLAN-Passwort?|=|Wie isch s WLAN-Passwort?|What is the wifi password?#internet
+La llave, por favor|Den Schlüssel, bitte|=|De Schlüssel, bitte|The key, please
+La calefacción no funciona|Die Heizung funktioniert nicht|=|D Heizig funktioniert nöd|The heating doesn't work
+No hay agua caliente|Es gibt kein warmes Wasser|=|Es hät kes warms Wasser|There is no hot water
+Necesito otra toalla|Ich brauche noch ein Handtuch|=|Ich bruche no es Tüechli|I need another towel
+Necesito otra almohada|Ich brauche noch ein Kissen|Ich brauche noch einen Polster|Ich bruche no es Chüssi|I need another pillow
+¿Puedo dejar aquí mi equipaje?|Kann ich mein Gepäck hier lassen?|Kann ich mein Gepäck da lassen?|Chan ich mis Gepäck da laa?|Can I leave my luggage here?
+Quisiera pagar la habitación|Ich möchte auschecken und zahlen|=|Ich möcht uschecke und zahle|I'd like to check out and pay
+¿Hay ascensor?|Gibt es einen Aufzug?|Gibt es einen Lift?|Hät's en Lift?|Is there an elevator?#elevador
+Es demasiado ruidoso|Es ist zu laut|=|Es isch z luut|It's too noisy
+## 🍽️ Restaurante
+Una mesa para dos, por favor|Einen Tisch für zwei, bitte|=|En Tisch für zwei, bitte|A table for two, please
+He reservado una mesa|Ich habe einen Tisch reserviert|=|Ich han en Tisch reserviert|I've reserved a table
+La carta, por favor|Die Speisekarte, bitte|=|D Spiischarte, bitte|The menu, please#menu
+¿Qué me recomienda?|Was empfehlen Sie?|=|Was empfehled Sie?|What do you recommend?
+Quisiera pedir|Ich möchte bestellen|=|Ich möcht bstelle|I'd like to order
+Para mí esto, por favor|Für mich das, bitte|=|Für mich das, bitte|This one for me, please
+La cuenta, por favor|Die Rechnung, bitte|Zahlen, bitte|Zahle, bitte|The bill, please#pagar
+¿Pagan juntos o por separado?|Zusammen oder getrennt?|=|Zäme oder separat?|Together or separate?
+Está bien así (propina)|Stimmt so|Passt so|Stimmt so|Keep the change
+¡Buen provecho!|Guten Appetit!|Mahlzeit!|En Guete!|Enjoy your meal!#que aproveche
+Estaba muy rico|Es war sehr lecker|Es war sehr gut|Es isch mega fein gsi|It was delicious#delicioso
+Soy vegetariano|Ich bin Vegetarier|=|Ich bi Vegetarier|I'm vegetarian
+Soy vegetariana|Ich bin Vegetarierin|=|Ich bi Vegetarierin|I'm vegetarian
+No como carne|Ich esse kein Fleisch|=|Ich isse kes Fleisch|I don't eat meat
+No como cerdo|Ich esse kein Schweinefleisch|=|Ich isse kes Schwiinigs|I don't eat pork
+¿Lleva nueces?|Sind da Nüsse drin?|=|Hät's da Nüss drin?|Does it contain nuts?#frutos secos alergia
+¿Es picante?|Ist das scharf?|=|Isch das scharf?|Is it spicy?
+Sin cebolla, por favor|Ohne Zwiebeln, bitte|=|Ohni Zwible, bitte|Without onions, please
+Sin gluten|glutenfrei|=|glutefrei|gluten-free
+Sin lactosa|laktosefrei|=|laktosefrei|lactose-free
+Para llevar, por favor|Zum Mitnehmen, bitte|=|Zum Mitnäh, bitte|To go, please
+Otra más, por favor|Noch eins, bitte|=|No eis, bitte|Another one, please
+Desayuno|das Frühstück|=|s Zmorge|breakfast
+Almuerzo, comida|das Mittagessen|=|s Zmittag|lunch
+Cena|das Abendessen|das Nachtmahl|s Znacht|dinner
+Merienda|die Zwischenmahlzeit|die Jause|s Zvieri|snack#aperitivo
+Plato del día|das Tagesgericht|das Tagesmenü|s Tagesmenü|dish of the day
+Postre|der Nachtisch|die Nachspeise|s Dessert|dessert
+Camarero, disculpe|Entschuldigung!|Herr Ober!|Exgüsi!|Excuse me! (to the waiter)#mesero
+Tenedor|die Gabel|=|d Gable|fork
+Cuchillo|das Messer|=|s Mässer|knife
+Cuchara|der Löffel|=|de Löffel|spoon
+Vaso|das Glas|=|s Glas|glass
+Plato|der Teller|=|de Täller|plate
+Servilleta|die Serviette|=|d Serviette|napkin
+## 🥨 Comida
+Pan|das Brot|=|s Brot|bread
+Panecillo|das Brötchen|die Semmel|s Brötli|bread roll#bolillo
+Cruasán|das Croissant|das Kipferl|s Gipfeli|croissant#cuernito
+Mantequilla|die Butter|=|de Anke|butter
+Queso|der Käse|=|de Chäs|cheese
+Huevo|das Ei|=|s Ei|egg
+Huevos revueltos|das Rührei|die Eierspeis|s Rüehrei|scrambled eggs
+Jamón|der Schinken|=|de Schinke|ham
+Salchicha|die Wurst|=|d Wurscht|sausage
+Carne|das Fleisch|=|s Fleisch|meat
+Carne picada|das Hackfleisch|das Faschierte|s Ghackets|ground meat#molida
+Pollo|das Hähnchen|das Hendl|s Poulet|chicken
+Res, ternera|das Rindfleisch|=|s Rindfleisch|beef#vaca
+Cerdo|das Schweinefleisch|=|s Schwiinefleisch|pork#puerco
+Pescado|der Fisch|=|de Fisch|fish
+Papa, patata|die Kartoffel|der Erdapfel|de Härdöpfel|potato
+Papas fritas|die Pommes|=|d Pommes frites|french fries#patatas
+Arroz|der Reis|=|de Riis|rice
+Pasta|die Nudeln|=|d Teigware|pasta#fideos
+Sopa|die Suppe|=|d Suppe|soup
+Ensalada|der Salat|=|de Salat|salad
+Tomate|die Tomate|der Paradeiser|d Tomate|tomato#jitomate
+Cebolla|die Zwiebel|=|d Zwible|onion
+Ajo|der Knoblauch|=|de Chnoblauch|garlic
+Zanahoria|die Möhre|die Karotte|s Rüebli|carrot
+Coliflor|der Blumenkohl|der Karfiol|de Bluemechöhl|cauliflower
+Judías verdes, ejotes|die grünen Bohnen|die Fisolen|d Bohne|green beans
+Pimiento|die Paprika|der Paprika|d Peperoni|bell pepper#morron
+Berenjena|die Aubergine|die Melanzani|d Aubergine|eggplant
+Maíz|der Mais|der Kukuruz|de Mais|corn#elote
+Calabacín|die Zucchini|=|d Zucchetti|zucchini#calabacita
+Setas, champiñones|die Pilze|die Schwammerl|d Pilz|mushrooms#hongos
+Manzana|der Apfel|=|de Öpfel|apple
+Pera|die Birne|=|d Bire|pear
+Plátano|die Banane|=|d Banane|banana
+Naranja|die Orange|=|d Orange|orange
+Fresa|die Erdbeere|=|s Erdbeeri|strawberry
+Albaricoque, chabacano|die Aprikose|die Marille|d Aprikose|apricot#damasco
+Ciruela|die Pflaume|die Zwetschke|d Zwätschge|plum
+Uvas|die Trauben|die Weintrauben|d Truube|grapes
+Pastel, tarta|der Kuchen|=|de Chueche|cake
+Helado|das Eis|=|s Glace|ice cream
+Crema batida, nata|die Schlagsahne|das Schlagobers|de Schlagrahm|whipped cream
+Yogur|der Joghurt|das Joghurt|s Joghurt|yogurt
+Mermelada|die Marmelade|=|d Gomfi|jam
+Miel|der Honig|=|de Hung|honey
+Dulce, caramelo|das Bonbon|das Zuckerl|s Zältli|candy
+Crepe|der Pfannkuchen|die Palatschinke|d Omelette|pancake
+Sal|das Salz|=|s Salz|salt
+Pimienta|der Pfeffer|=|de Pfäffer|pepper
+Azúcar|der Zucker|=|de Zucker|sugar
+Aceite|das Öl|=|s Öl|oil
+Rábano picante|der Meerrettich|der Kren|de Meerrettich|horseradish
+## ☕ Bebidas
+Un agua sin gas, por favor|Ein stilles Wasser, bitte|=|Es stills Wasser, bitte|A still water, please
+Un agua con gas, por favor|Ein Mineralwasser mit Kohlensäure, bitte|Ein prickelndes Mineralwasser, bitte|Es Mineral mit, bitte|A sparkling water, please
+Agua del grifo, por favor|Leitungswasser, bitte|=|Hahnewasser, bitte|Tap water, please#llave
+Un café, por favor|Einen Kaffee, bitte|Einen Verlängerten, bitte|En Kafi crème, bitte|A coffee, please
+Un café con leche, por favor|Einen Milchkaffee, bitte|Eine Melange, bitte|E Schale, bitte|A coffee with milk, please
+Un té, por favor|Einen Tee, bitte|=|En Tee, bitte|A tea, please
+Una cerveza, por favor|Ein Bier, bitte|=|Es Bier, bitte|A beer, please
+Una cerveza de medio litro|Ein großes Bier|Ein Krügerl|Es grosses Bier|A large beer
+Una cerveza pequeña|Ein kleines Bier|Ein Seidl|E Stange|A small beer
+Un vino tinto, por favor|Einen Rotwein, bitte|=|En Rotwii, bitte|A red wine, please
+Un vino blanco, por favor|Einen Weißwein, bitte|=|En Wiisswii, bitte|A white wine, please
+Vino con agua con gas|die Weinschorle|der G'spritzte|de Gsprützte|wine spritzer
+Jugo de manzana con gas|die Apfelschorle|der Apfelsaft gespritzt|d Öpfelschorle|apple juice spritzer#zumo
+Jugo de naranja|der Orangensaft|=|de Orangesaft|orange juice#zumo
+Leche|die Milch|=|d Milch|milk
+Chocolate caliente|die heiße Schokolade|der Kakao|di heissi Schoggi|hot chocolate
+Con hielo|mit Eis|=|mit Iis|with ice
+Sin hielo|ohne Eis|=|ohni Iis|without ice
+Sin alcohol|alkoholfrei|=|alkoholfrei|non-alcoholic
+Sin azúcar|ohne Zucker|=|ohni Zucker|without sugar
+## 🛍️ Compras y dinero
+¿Cuánto cuesta?|Was kostet das?|=|Was choschtet das?|How much does it cost?#vale precio
+Es demasiado caro|Das ist zu teuer|=|Das isch z tüür|It's too expensive
+¿Tiene algo más barato?|Haben Sie etwas Günstigeres?|=|Händ Sie öppis Günschtigers?|Do you have something cheaper?
+Solo estoy mirando|Ich schaue nur|=|Ich lueg nume|I'm just looking
+¿Tiene ...?|Haben Sie ...?|=|Händ Sie ...?|Do you have ...?
+Me lo llevo|Ich nehme es|=|Ich nime's|I'll take it
+¿Puedo pagar con tarjeta?|Kann ich mit Karte zahlen?|=|Chan ich mit Charte zahle?|Can I pay by card?
+En efectivo|bar|=|bar|in cash
+El recibo, por favor|Den Kassenbon, bitte|Die Rechnung, bitte|D Quittig, bitte|The receipt, please#ticket
+Una bolsa, por favor|Eine Tüte, bitte|Ein Sackerl, bitte|En Sack, bitte|A bag, please
+¿Dónde hay un cajero automático?|Wo gibt es einen Geldautomaten?|Wo gibt es einen Bankomat?|Wo hät's en Bancomat?|Where is there an ATM?
+Quiero cambiar dinero|Ich möchte Geld wechseln|=|Ich möcht Gäld wächsle|I'd like to exchange money
+¿Me lo puedo probar?|Kann ich das anprobieren?|=|Chan ich das aaprobiere?|Can I try it on?
+¿Lo tiene en una talla más grande?|Haben Sie das eine Nummer größer?|=|Händ Sie das e Nummere grösser?|Do you have it one size bigger?
+¿Lo tiene en una talla más pequeña?|Haben Sie das eine Nummer kleiner?|=|Händ Sie das e Nummere chliiner?|Do you have it one size smaller?
+Quiero devolver esto|Ich möchte das zurückgeben|=|Ich möcht das zrugg gäh|I'd like to return this
+Caja|die Kasse|die Kassa|d Kasse|checkout
+Supermercado|der Supermarkt|=|de Supermärt|supermarket
+Panadería|die Bäckerei|=|d Bäckerei|bakery
+Estanco (tabaco, revistas)|der Kiosk|die Trafik|de Kiosk|newsstand#cigarros
+Dinero|das Geld|=|s Gäld|money
+Monedas, cambio|das Kleingeld|=|s Münz|coins#suelto
+Oferta|das Angebot|die Aktion|d Aktion|special offer#descuento rebaja
+Tarjeta SIM|die SIM-Karte|=|d SIM-Charte|SIM card
+Cargador|das Ladegerät|=|s Ladegrät|charger
+Pilas|die Batterien|=|d Batterie|batteries
+Regalo|das Geschenk|=|s Gschänk|gift
+Ropa|die Kleidung|das Gewand|d Chleider|clothes
+Zapatos|die Schuhe|=|d Schueh|shoes
+Chaqueta|die Jacke|=|d Jagge|jacket#chamarra
+Gorro|die Mütze|die Haube|d Chappe|beanie
+Camiseta|das T-Shirt|das Leiberl|s T-Shirt|T-shirt#playera
+Tintorería|die Reinigung|die Putzerei|d Reinigung|dry cleaner's#lavanderia
+## 🔢 Números
+Cero|null|=|null|zero#0
+Uno|eins|=|eis|one#1
+Dos|zwei|=|zwei|two#2
+Tres|drei|=|drü|three#3
+Cuatro|vier|=|vier|four#4
+Cinco|fünf|=|foif|five#5
+Seis|sechs|=|sächs|six#6
+Siete|sieben|=|sibe|seven#7
+Ocho|acht|=|acht|eight#8
+Nueve|neun|=|nüün|nine#9
+Diez|zehn|=|zäh|ten#10
+Once|elf|=|elf|eleven#11
+Doce|zwölf|=|zwölf|twelve#12
+Trece|dreizehn|=|drizäh|thirteen#13
+Catorce|vierzehn|=|vierzäh|fourteen#14
+Quince|fünfzehn|=|füfzäh|fifteen#15
+Dieciséis|sechzehn|=|sächzäh|sixteen#16
+Diecisiete|siebzehn|=|sibzäh|seventeen#17
+Dieciocho|achtzehn|=|achtzäh|eighteen#18
+Diecinueve|neunzehn|=|nüünzäh|nineteen#19
+Veinte|zwanzig|=|zwänzg|twenty#20
+Veintiuno|einundzwanzig|=|einezwänzg|twenty-one#21
+Treinta|dreißig|=|drissg|thirty#30
+Cuarenta|vierzig|=|vierzg|forty#40
+Cincuenta|fünfzig|=|füfzg|fifty#50
+Sesenta|sechzig|=|sächzg|sixty#60
+Setenta|siebzig|=|sibezg|seventy#70
+Ochenta|achtzig|=|achtzg|eighty#80
+Noventa|neunzig|=|nüünzg|ninety#90
+Cien|hundert|=|hundert|one hundred#100
+Doscientos|zweihundert|=|zweihundert|two hundred#200
+Mil|tausend|=|tuusig|one thousand#1000
+La mitad|die Hälfte|=|d Hälfti|half
+Un kilo|ein Kilo|=|es Kilo|one kilo
+100 gramos|hundert Gramm|zehn Deka|hundert Gramm|100 grams#cien
+## 🕐 Hora, días y tiempo
+¿Qué hora es?|Wie spät ist es?|=|Wie spaat isch es?|What time is it?
+Son las tres|Es ist drei Uhr|=|Es isch drü|It's three o'clock
+Son las dos y media|Es ist halb drei|=|Es isch halbi drü|It's half past two
+Son las tres y cuarto|Es ist Viertel nach drei|=|Es isch Viertel ab drü|It's quarter past three
+Son las tres menos cuarto|Es ist Viertel vor drei|=|Es isch Viertel vor drü|It's quarter to three
+Hoy|heute|=|hüt|today
+Mañana (el día siguiente)|morgen|=|morn|tomorrow
+Pasado mañana|übermorgen|=|übermorn|the day after tomorrow
+Ayer|gestern|=|geschter|yesterday
+Ahora|jetzt|=|jetzt|now
+Más tarde|später|=|spöter|later
+Pronto|bald|=|bald|soon
+Siempre|immer|=|immer|always
+Nunca|nie|=|nie|never
+Este año|dieses Jahr|heuer|das Jahr|this year
+Por la mañana|am Morgen|in der Früh|am Morge|in the morning
+Por la tarde|am Nachmittag|=|am Namittag|in the afternoon
+Por la noche|am Abend|=|am Abig|in the evening
+Lunes|Montag|=|Mäntig|Monday
+Martes|Dienstag|=|Ziischtig|Tuesday
+Miércoles|Mittwoch|=|Mittwuch|Wednesday
+Jueves|Donnerstag|=|Dunschtig|Thursday
+Viernes|Freitag|=|Friitig|Friday
+Sábado|Samstag|=|Samschtig|Saturday
+Domingo|Sonntag|=|Sunntig|Sunday
+Enero|Januar|Jänner|Januar|January
+Febrero|Februar|Feber|Februar|February
+Marzo|März|=|März|March
+Abril|April|=|April|April
+Mayo|Mai|=|Mai|May
+Junio|Juni|=|Juni|June
+Julio|Juli|=|Juli|July
+Agosto|August|=|Auguscht|August
+Septiembre|September|=|Septämber|September
+Octubre|Oktober|=|Oktober|October
+Noviembre|November|=|Novämber|November
+Diciembre|Dezember|=|Dezämber|December
+Primavera|der Frühling|=|de Früelig|spring
+Verano|der Sommer|=|de Summer|summer
+Otoño|der Herbst|=|de Herbscht|autumn
+Invierno|der Winter|=|de Winter|winter
+Hace buen tiempo|Das Wetter ist schön|=|S Wätter isch schön|The weather is nice
+Llueve|Es regnet|=|Es rägnet|It's raining
+Nieva|Es schneit|=|Es schneit|It's snowing
+Hace frío|Es ist kalt|=|Es isch chalt|It's cold
+Hace calor|Es ist heiß|=|Es isch heiss|It's hot
+## 💼 Trabajo, casa y vida diaria
+Busco trabajo|Ich suche Arbeit|=|Ich sueche Arbet|I'm looking for work
+Tengo una cita|Ich habe einen Termin|=|Ich han en Termin|I have an appointment
+Quisiera pedir una cita|Ich möchte einen Termin vereinbaren|=|Ich möcht en Termin abmache|I'd like to make an appointment
+¿Dónde tengo que firmar?|Wo muss ich unterschreiben?|=|Wo mues ich underschriibe?|Where do I have to sign?
+¿Puede ayudarme con este formulario?|Können Sie mir mit diesem Formular helfen?|=|Chönd Sie mir mit dem Formular hälfe?|Can you help me with this form?
+¿Cuál es su número de teléfono?|Wie ist Ihre Telefonnummer?|=|Wie isch Ihri Telefonnummere?|What is your phone number?
+Mi número es ...|Meine Nummer ist ...|=|Mini Nummere isch ...|My number is ...
+¿Cuál es la dirección?|Wie ist die Adresse?|=|Wie isch d Adrässe?|What is the address?
+Busco un apartamento|Ich suche eine Wohnung|=|Ich sueche e Wohnig|I'm looking for an apartment#departamento piso
+¿Cuánto es el alquiler?|Wie hoch ist die Miete?|=|Wie höch isch de Mietzins?|How much is the rent?#renta
+Pasaporte|der Pass|=|de Pass|passport
+Documento de identidad|der Personalausweis|=|d Identitätscharte|ID card#identificacion
+Trabajo|die Arbeit|=|d Arbet|work
+Jefe|der Chef|=|de Chef|boss
+Compañero de trabajo|der Kollege|=|de Arbetskolleg|coworker#colega
+Descanso, pausa|die Pause|=|d Pause|break
+Escuela|die Schule|=|d Schuel|school
+Casa|das Haus|=|s Huus|house
+Cocina|die Küche|=|d Chuchi|kitchen
+Cama|das Bett|=|s Bett|bed
+Silla|der Stuhl|der Sessel|de Stuehl|chair
+Mesa|der Tisch|=|de Tisch|table
+Armario|der Schrank|der Kasten|de Chaschte|closet#ropero
+Refrigerador|der Kühlschrank|der Eiskasten|de Chüelschrank|refrigerator#nevera
+Ventana|das Fenster|=|s Fänschter|window
+Puerta|die Tür|=|d Tür|door
+Escalera|die Treppe|die Stiege|d Stäge|stairs
+Bote de basura|der Mülleimer|der Mistkübel|de Abfallchübel|trash can#cubo papelera
+Teléfono móvil|das Handy|=|s Handy|cell phone#celular
+Familia|die Familie|=|d Familie|family
+Madre|die Mutter|=|d Mueter|mother#mama
+Padre|der Vater|=|de Vater|father#papa
+Hijo|der Sohn|=|de Sohn|son
+Hija|die Tochter|=|d Tochter|daughter
+Niño|der Junge|der Bub|de Bueb|boy
+Niña|das Mädchen|das Mädel|s Meitli|girl
+Amigo|der Freund|=|de Fründ|friend
+Amiga|die Freundin|=|d Fründin|friend
+Esposo|der Mann|=|de Maa|husband
+Esposa|die Frau|=|d Frau|wife
+Perro|der Hund|=|de Hund|dog
+Gato|die Katze|=|d Chatz|cat
+## 🎨 Adjetivos y colores
+Bueno|gut|=|guet|good
+Malo|schlecht|=|schlächt|bad
+Grande|groß|=|gross|big
+Pequeño|klein|=|chlii|small
+Caro|teuer|=|tüür|expensive
+Barato|billig|=|billig|cheap
+Caliente|heiß|=|heiss|hot
+Frío|kalt|=|chalt|cold
+Nuevo|neu|=|neu|new
+Viejo|alt|=|alt|old
+Rápido|schnell|=|schnäll|fast
+Lento|langsam|=|langsam|slow
+Bonito|schön|=|schön|beautiful
+Feo|hässlich|schiach|wüescht|ugly
+Fácil|einfach|=|eifach|easy
+Difícil|schwierig|=|schwirig|difficult
+Más|mehr|=|meh|more
+Menos|weniger|=|weniger|less
+Mucho|viel|=|vil|a lot
+Poco|wenig|=|wenig|little
+Con|mit|=|mit|with
+Sin|ohne|=|ohni|without
+Rojo|rot|=|rot|red
+Azul|blau|=|blau|blue
+Verde|grün|=|grüen|green
+Amarillo|gelb|=|gälb|yellow
+Blanco|weiß|=|wiiss|white
+Negro|schwarz|=|schwarz|black
+Gris|grau|=|grau|gray
+Marrón, café|braun|=|bruun|brown
