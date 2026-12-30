@@ -1,0 +1,5 @@
+const {chromium}=require('playwright'),{spawn}=require('child_process'),fs=require('fs');const port=process.argv[3];
+(async()=>{const s=spawn('python3',[__dirname+'/srv.py',port]);await new Promise(r=>setTimeout(r,900));const b=await chromium.launch();const p=await b.newPage();p.on('console',m=>/error|warn/.test(m.type())&&console.log('  consola:',m.text()));
+await p.goto(`http://localhost:${port}/traductor/`);await p.waitForFunction(()=>__t.ready.ok,null,{timeout:40000});let i=0,v=0,t=Date.now();
+for(const l of fs.readFileSync(process.argv[2],'utf8').trim().split('\n')){const[c,x]=l.split('|');const r=await p.evaluate(async x=>{const r=await __t.translate(x,'es');return{r:r.map(q=>q.t),f:__t.Sp.last}},x);if(r.r.some(q=>!q.trim()))v++;console.log(`${++i} [${c}] ${x}${r.f?'\n   ~ '+r.f:''}\n   EN ${r.r[3]}\n   DE ${r.r[0]}${r.r[1]!==r.r[0]?'\n   AT '+r.r[1]:''}\n   CH ${r.r[2]}`)}
+console.log('vacías',v,'ms por frase',Math.round((Date.now()-t)/i));await b.close();s.kill();process.exit()})().catch(e=>{console.log(e);process.exit(1)})

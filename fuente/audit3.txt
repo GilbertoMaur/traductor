@@ -1,0 +1,20 @@
+comida|Hola buenos dias
+comida|Hola, buenos días, ¿me puede dar un café con leche y un croissant?
+comida|¿Tienen menú para niños y una silla alta para bebé?
+comida|La sopa está muy salada, ¿me la puede cambiar por otra cosa?
+medico|Necesito ver a un médico urjente, tengo mucho dolor de estómago
+medico|Se me perdieron mis medicinas y necesito una receta nueva
+medico|Soy alérgico a la aspirina y al ibuprofeno
+medico|Me corté el dedo con un cuchillo y no para de sangrar
+turismo|¿Me puede llamar un tacsi para ir a la estación, por favor?
+turismo|¿Dónde compro los boletos para el tranvía y cuánto cuestan?
+turismo|Me robaron la cartera y el pasaporte, ¿dónde está la policía?
+turismo|¿A qué hora es el check out y dónde dejamos las llaves?
+social|Hola, ¿cómo está? Me da mucho gusto conocerlo
+social|¿De dónde eres y qué te gusta hacer en tu tiempo libre?
+social|Muchas gracias por la invitasión, todo estuvo delicioso
+cultura|¿A qué hora empiesa la misa en la catedral?
+cultura|¿Me puede explicar qué significa esta palabra?
+ocio|¿Qué se puede hacer por aquí en la noche con niños?
+ocio|¿Dónde están los mejores mercados de navidad de la ciudad?
+ocio|Queremos alquilar una bisicleta para recorrer el lago

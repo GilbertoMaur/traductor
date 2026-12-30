@@ -1,0 +1,50 @@
+comida|Buenas noches, ¿tiene una mesa libre para cuatro personas cerca de la ventana?
+comida|¿Me puede recomendar un plato típico de la región que no sea muy pesado?
+comida|Soy alergico a los mariscos, ¿este plato lleva camarones?
+comida|Quisiera la carne bien cocida y las papas fritas aparte, por favor
+comida|Disculpe, pedimos hace media hora y todavía no nos han traido la comida
+comida|¿Nos puede traer la cuenta por separado, por favor?
+comida|Mi esposa es vegetariana, ¿que opciones tienen sin carne?
+comida|¿El agua de la llave se puede tomar aquí?
+comida|Me gustaría probar el vino de la casa, pero solo una copa
+medico|Me duele mucho la cabesa desde ayer y tengo fiebre
+medico|Me torcí el tobillo bajando las escaleras y no puedo caminar bien
+medico|Necesito un medicamento para la tos que no me dé sueño
+medico|Mi hija se cayó y se golpeó la cabeza, necesitamos un doctor
+medico|¿Cada cuántas horas tengo que tomar estas pastillas?
+medico|Tengo diabetes y se me acabó la insulina
+medico|Estoy embarazada de cinco meses y me siento mareada
+medico|¿Donde esta la farmacia de guardia mas sercana?
+medico|Creo que me rompí el brazo, me duele cuando lo muevo
+medico|Tengo seguro de viaje, ¿qué documentos necesita para atenderme?
+turismo|¿A qué hora sale el último tren a Salzburgo y de qué andén?
+turismo|Perdimos la conexión por el retraso del tren, ¿que podemos hacer?
+turismo|¿Cuánto cuesta la entrada al museo para dos adultos y un niño?
+turismo|Quiero hacer una excurcion a las montañas, ¿hay visitas guiadas en español?
+turismo|¿Puedo dejar mi equipaje aquí hasta las cinco de la tarde?
+turismo|La abitacion huele a humo, ¿nos pueden cambiar a otra?
+turismo|Reservé una habitación doble por tres noches a nombre de García
+turismo|¿Este autobús pasa por el centro o tengo que hacer transbordo?
+turismo|¿Nos puede tomar una foto con el castillo de fondo, por favor?
+turismo|¿Hay que pagar peaje o comprar una viñeta para la autopista?
+turismo|Mi maleta no llegó en el vuelo de Madrid, ¿donde puedo reclamarla?
+social|Mucho gusto, me llamo Carlos y soy de México
+social|¿A qué te dedicas y desde cuándo vives aquí?
+social|Estoy aprendiendo alemán, así que hable despasio, por favor
+social|Me la pasé muy bien contigo, ¿quieres tomar un café mañana?
+social|Perdón por llegar tarde, había mucho trafico
+social|¿Te puedo invitar a cenar este fin de semana?
+social|Gracias por su ayuda, fue usted muy amable conmigo
+social|Quiero presentarte a mi hermano, vive en Zúrich desde hace dos años
+social|No conozco a nadie en esta ciudad, ¿adónde sale la gente joven?
+cultura|¿En qué año se construyó esta iglesia y quién fue el arquitecto?
+cultura|¿Que costumbres debo conocer antes de visitar a una familia austriaca?
+cultura|¿Se puede tomar fotos sin flash dentro del museo?
+cultura|Me interesa mucho la istoria de esta ciudad, ¿hay algún libro en español?
+cultura|¿Qué se celebra en esta fiesta y por qué la gente lleva trajes tradicionales?
+cultura|¿Es costumbre dejar propina en los restaurantes de Suiza?
+ocio|¿Todavía hay boletos para el consierto de esta noche?
+ocio|¿A qué hora empieza la película y está en inglés o en alemán?
+ocio|Quiero dos entradas para el partido del sabado, lo más cerca posible de la cancha
+ocio|¿Dónde se puede escuchar música en vivo cerca de aquí?
+ocio|¿Cuánto cuesta alquilar unos esquís y tomar una clase para principiantes?

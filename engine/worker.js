@@ -326,12 +326,12 @@ class BergamotTranslatorWorker {
 
         // Defaults
         let modelConfig = YAML.parse(`
-            beam-size: 1
+            beam-size: 5
             normalize: 1.0
             word-penalty: 0
             cpu-threads: 0
             gemm-precision: int8shiftAlphaAll
-            skip-cost: true
+            skip-cost: false
         `);
 
         if (buffers.config)

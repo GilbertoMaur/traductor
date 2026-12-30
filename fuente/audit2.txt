@@ -1,0 +1,40 @@
+comida|¿Está incluido el servicio en la cuenta o hay que dejar propina?
+comida|Este plato está frío, ¿lo pueden calentar, por favor?
+comida|Queremos pedir dos hamburguesas, una sin quezo, y tres refrescos
+comida|¿Qué me recomienda para desayunar que no tenga gluten?
+comida|¿A qué hora cierran la cocina? Venimos seis personas
+comida|Creo que hay un herror en la cuenta, nosotros no pedimos vino
+medico|Tengo diarrea y vómito desde anoche, creo que me cayó mal la comida
+medico|¿Puedo tomar este medicamento si soy alérgica a la penisilina?
+medico|Mi papá tiene dolor en el pecho y no puede respirar bien
+medico|Me picó una abeja y se me está hinchando la mano
+medico|¿Necesito receta para comprar antibióticos?
+medico|Se me rompió un diente y necesito un dentista hoy mismo
+medico|Tomo pastillas para la precion alta todos los días
+turismo|Disculpe, creo que estamos perdidos, ¿cómo llegamos a la catedral?
+turismo|¿Cuál es la mejor manera de llegar al aeropuerto a las seis de la mañana?
+turismo|Quisiera cambiar mi vuelo para el próximo lunes, ¿tiene algún costo?
+turismo|¿Me puede despertar mañana a las siete, por favor?
+turismo|El aire acondisionado de la habitación no funciona
+turismo|¿Hay descuento para estudiantes o personas mayores?
+turismo|Dejé mi mochila en el taxi, ¿como puedo recuperarla?
+turismo|¿Se puede llegar caminando o es mejor tomar el autobús?
+turismo|¿Dónde puedo rentar una bicicleta por todo el día?
+social|Es la primera vez que visito Austria y me encanta
+social|¿Tienes planes para el sábado? Podríamos ir al cine
+social|No hablo muy bien alemán, pero estoy tratando de aprender
+social|Feliz cumpleaños, te deseo lo mejor
+social|Estoy casado y tengo dos hijos que viven en México
+social|¿Me das tu número de teléfono para seguir en contacto?
+social|Fue un plaser conocerte, espero verte pronto
+cultura|¿Qué lugares istóricos nos recomienda visitar en un solo día?
+cultura|¿Hay que quitarse los zapatos antes de entrar a la casa?
+cultura|¿Cuál es la comida más típica de Navidad en Alemania?
+cultura|¿Quién pintó este cuadro y de qué época es?
+cultura|¿Las tiendas abren los domingos en este país?
+ocio|¿Hay algún bar con buen ambiente donde se pueda bailar salsa?
+ocio|¿Cuánto dura la obra de teatro y hay intermedio?
+ocio|¿Hay que reserbar con anticipación para entrar al parque de diversiones?
+ocio|Queremos ir a la piscina, ¿dónde podemos cambiarnos de ropa?
+ocio|¿A qué hora abre la discoteca y cuánto cuesta entrar?
+ocio|Me gustaría ver un partido de fútbol en el estadio

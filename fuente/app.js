@@ -29,43 +29,57 @@ async function setup(){
   if(navigator.storage&&navigator.storage.persist)navigator.storage.persist().catch(function(){});
   var miss=false;for(var f of FILES)if(!await has(f[0]))miss=true;
   if(miss){$('dl').hidden=true;await inOrder(FILES,3)}
-  status('Preparando…');await loadDicts();await engine('es');
+  status('Preparando…');await loadDicts();await solo(function(){return engine('es')});
   ready.ok=true;status('✓ Listo: funciona sin internet');setTimeout(function(){status('')},6000);run();
  }catch(e){console.warn(e);status((e.message||'Algo falló')+' Toca «Descargar» para seguir donde se quedó.');$('dl').hidden=false}
 }
 /* ---- motor ---- */
-var W,seq=0,wait={};
-function call(name){var a=[].slice.call(arguments,1);return new Promise(function(ok,no){wait[++seq]=[ok,no];W.postMessage({id:seq,name:name,args:a})})}
-async function start(){if(W)return;W=new Worker('engine/worker.js?v='+V);W.onmessage=function(m){var x=m.data,p=wait[x.id];delete wait[x.id];if(!p)return;x.error?p[1](Error(x.error.message)):p[0](x.result)};W.onerror=function(e){console.warn('worker',e.message);for(var k in wait)wait[k][1](Error('El motor se detuvo.'));wait={};W=null;eng={}};await call('initialize',{})}
-var eng={},PAIRS={es:['es-en','en-de'],de:['de-en','en-es'],en:['en-es']};
-async function engine(src){await start();var need=PAIRS[src];
- for(var k in eng)if(need.indexOf(k)<0){var a=k.split('-');delete eng[k];await call('freeTranslationModel',{from:a[0],to:a[1]})}
+var W,seq=0,wait={},eng={},uses=0,lock=Promise.resolve();
+var PAIRS={es:['es-en','en-de'],de:['de-en','en-es'],en:['en-es']};
+function call(name){var a=[].slice.call(arguments,1);return new Promise(function(ok,no){
+ var id=++seq,to=setTimeout(function(){delete wait[id];no(Error('El motor no responde.'))},25000);
+ wait[id]=[function(v){clearTimeout(to);ok(v)},function(e){clearTimeout(to);no(e)}];W.postMessage({id:id,name:name,args:a})})}
+function kill(){if(W)W.terminate();W=null;eng={};uses=0;var w=wait;wait={};for(var k in w)w[k][1](Error('El motor se reinició.'))}
+async function start(){if(W)return;var w=W=new Worker('engine/worker.js?v=2');
+ w.onmessage=function(m){var x=m.data,p=wait[x.id];delete wait[x.id];if(!p)return;x.error?p[1](Error(x.error.message)):p[0](x.result)};
+ w.onerror=function(e){console.warn('worker',e.message);if(W===w)kill()};await call('initialize',{})}
+// Al cambiar de idioma se arranca un motor limpio: así no se acumula memoria.
+async function engine(src){var need=PAIRS[src];
+ if(uses>120||Object.keys(eng).some(function(k){return need.indexOf(k)<0}))kill();
+ await start();
  for(var p of need)if(!eng[p]){var b=p.split('-');await call('loadFromCache',DC,{from:b[0],to:b[1]},url('models/'+p));eng[p]=1}}
-async function mt(p,txt){var a=p.split('-');return (await call('translate',{models:[{from:a[0],to:a[1]}],texts:[{text:txt,html:false}]}))[0].target.text}
+// Una sola tarea a la vez; si falla o sale vacía, reinicia y reintenta.
+function solo(f){var r=lock.then(f,f);lock=r.catch(function(){});return r}
+async function mtx(src,p,txt){var a=p.split('-');
+ for(var k=0;;k++){try{await engine(src);uses++;
+   var o=(await call('translate',{models:[{from:a[0],to:a[1]}],texts:[{text:txt,html:false}]}))[0].target.text;
+   if(o.trim()||!/[a-zñáéíóúäöüß0-9]/i.test(txt))return o;throw Error('La traducción salió vacía.')
+  }catch(e){console.warn('reintento',e.message);kill();if(k>=2)throw e}}}
 var Dd,De;
 async function dict(f){var r=await (await caches.open(DC)).match(url(f)),t=await new Response(r.body.pipeThrough(new DecompressionStream('gzip'))).text(),m=new Map();t.split('\n').forEach(function(l){var i=l.indexOf('\t');m.set(l.slice(0,i),l.slice(i+1))});return m}
-async function loadDicts(){if(!Dd){Dd=await dict('models/pron-de.gz');De=await dict('models/pron-en.gz')}}
+async function loadDicts(){if(!Dd){Sp.load(await (async function(){var r=await fetch('palabras-es.gz');return new Response(r.body.pipeThrough(new DecompressionStream('gzip')))  .text()})().catch(function(e){console.warn('corrector',e.message);return''}));Dd=await dict('models/pron-de.gz');De=await dict('models/pron-en.gz')}}
 /* ---- traducir ---- */
 var src='es',book={},revb={};
 P.forEach(function(r){var base=n(r[0].replace(/\(.*?\)/g,''));if(!/\.\.\./.test(r[0])&&!book[base])book[base]=r;});
 P.forEach(function(r){if(!/\.\.\./.test(r[0]))[1,3,5].forEach(function(j){var k=n(r[j]);if(!revb[k])revb[k]=r[0]})});
 function row(k,name,t,p){return{k:k,name:name,t:t,p:p}}
-async function translate(text,from){
+function translate(text,from,live){return solo(function(){return live&&!live()?null:translate1(text,from)})}
+async function translate1(text,from){
+ var mt=function(p,t){return mtx(from,p,t)};
  text=text.trim();if(!text)return[];
  if(from==='es'){
-  var b=book[n(text)];
+  Sp.last='';var b=book[n(text)]||book[n(Sp.fix(text))];
   if(b)return[row('de','Alemán',b[1],b[2]),row('at','Austria',b[3],b[4]),row('ch','Suiza',b[5],b[6]),row('en','Inglés',b[7],b[8])];
   var lines=text.split(/\n+/).filter(function(x){return x.trim()}),E=[],D=[];
-  await engine('es');
-  for(var l of lines){var c=Conv.clean(l),e=(await mt('es-en',c)).trim(),g=(await mt('en-de',e)).trim();
+  var fixed=[];for(var l of lines){var f0=Sp.fix(l);fixed.push(f0);var c=Conv.clean(f0),e=Conv.postEn((await mt('es-en',c)).trim(),c),g=(await mt('en-de',e)).trim();
    if(!/[.?!…]\s*$/.test(l)&&/\.$/.test(g)&&/\.$/.test(c)){g=g.replace(/\.$/,'');e=e.replace(/\.$/,'')}
-   E.push(e);D.push(Conv.formal(Conv.post(g,l),l))}
+   E.push(e);D.push(Conv.formal(Conv.post(g,c),f0).replace(/Freut sich, Sie/g,'Freut mich, Sie').replace(/(Anschluss(?:zug)?\b[^.?!,]*) verloren/g,'$1 verpasst'))}
+  Sp.last=fixed.join(' ')!==lines.join(' ')?fixed.join('\n'):'';
   var de=D.join('\n'),en=E.join('\n'),at=D.map(Conv.at).join('\n'),ch=D.map(Conv.swiss).join('\n');
   return[row('de','Alemán',de,Conv.pron(de,Dd,Conv.gde)),row('at','Austria',at,Conv.pron(at,Dd,Conv.gde)),row('ch','Suiza (aproximado)',ch,SW.pron(ch)),row('en','Inglés',en,Conv.pron(en,De,function(x){return x}))];
  }
- await engine(from);
  if(from==='en')return[row('es','Español',(await mt('en-es',text)).trim(),'')];
- var rb=revb[n(text)];if(rb)return[row('es','Español',rb,'')];
+ var rb=revb[n(text)];if(rb&&text.split(' ').length<4)return[row('es','Español',rb,'')];
  var t=/[.?!…]$/.test(text)||text.split(' ').length<3?text:text+(/^(wo|wann|wie|was|wer|warum|haben|können|möchten|sind|ist|brauchen|wollen|kann|darf)\b/i.test(text)?'?':'.');
  return[row('es','Español',(await mt('en-es',await mt('de-en',t))).trim(),'')];
 }
@@ -79,7 +93,8 @@ function btn(t,f,c){var b=el('button',c||'',t);b.type='button';b.addEventListene
 function cards(box,rows){box.textContent='';rows.forEach(function(r){var c=el('section','card '+r.k);c.lang=r.k==='es'?'es':r.k==='en'?'en':'de';c.appendChild(el('b','',r.name));var t=el('div','t',r.t);c.appendChild(t);if(r.p)c.appendChild(el('p','p',r.p));
   var a=el('div','a');if(sy&&r.k!=='ch')a.appendChild(btn('Escuchar',function(){say(r.t,r.k==='en'?'en':r.k==='es'?'es':'de')}));
   a.appendChild(btn('Copiar',function(b){navigator.clipboard.writeText(r.t).then(function(){b.textContent='Copiado';setTimeout(function(){b.textContent='Copiar'},1200)})}));
-  a.appendChild(btn('Mostrar',function(){big(r)}));c.appendChild(a);box.appendChild(c)})}
+  a.appendChild(btn('Mostrar',function(){big(r)}));
+  if(r.k==='de'&&ready.ok)a.appendChild(btn('Comprobar',async function(b){b.disabled=true;b.textContent='Comprobando…';var m;try{m='En alemán dice: «'+(await translate(r.t,'de'))[0].t+'»'}catch(e){m='No pude comprobarlo.'}b.remove();c.appendChild(el('p','p',m))}));c.appendChild(a);box.appendChild(c)})}
 function big(r){var b=$('big');b.textContent='';b.appendChild(btn('‹ Volver',function(){b.classList.remove('on')}));b.appendChild(el('div','h',r.t));if(r.p)b.appendChild(el('p','p',r.p));b.classList.add('on')}
 var q=$('q'),out=$('out'),tm,tick=0,last='';
 async function run(){
@@ -87,7 +102,7 @@ async function run(){
  if(!t){out.textContent='';return}
  if(!ready.ok&&!(src==='es'&&book[n(t)])){out.textContent='';out.appendChild(el('p','msg','El traductor aún no está descargado. Mientras tanto puedes usar la pestaña Frases.'));return}
  out.classList.add('wait');
- try{var r=await translate(t,src);if(me!==tick)return;cards(out,r);last=t}
+ try{var r=await translate(t,src,function(){return me===tick});if(me!==tick||!r)return;cards(out,r);if(src==='es'&&Sp.last)out.insertBefore(el('p','msg','Entendí: '+Sp.last),out.firstChild);last=t}
  catch(e){if(me!==tick)return;out.textContent='';out.appendChild(el('p','msg','No pude traducir eso. Cierra la app y vuelve a abrirla. ('+e.message+')'))}
  finally{if(me===tick)out.classList.remove('wait')}
 }
@@ -121,7 +136,7 @@ fq.addEventListener('input',function(){fr.textContent='';var s=fq.value.trim();c
 [].forEach.call(d.querySelectorAll('details.c[data-c]'),function(t){t.addEventListener('toggle',function(){if(t.open&&!t.dataset.f){t.dataset.f=1;P.forEach(function(r,i){if(r[10]===+t.dataset.c)t.appendChild(fent(i))})}})});
 d.addEventListener('click',function(ev){var t=ev.target.closest&&ev.target.closest('.e');if(!t)return;var r=P[+t.dataset.i],b=$('big');b.textContent='';b.appendChild(btn('‹ Volver',function(){b.classList.remove('on')}));b.appendChild(el('h1','',r[0]));var o=el('div');b.appendChild(o);cards(o,[row('de','Alemán',r[1],r[2]),row('at','Austria',r[3],r[4]),row('ch','Suiza',r[5],r[6]),row('en','Inglés',r[7],r[8])]);b.classList.add('on')});
 setSrc('es');recents();
-window.__t={translate:translate,ready:ready,setup:setup};
+window.__t={Sp:Sp,stop:kill,translate:translate,ready:ready,setup:setup};
 (async function(){
  if(typeof DecompressionStream==='undefined'||typeof WebAssembly==='undefined'){status('Tu iPhone necesita iOS 16.4 o posterior para el traductor. Las frases guardadas sí funcionan.');return}
  var all=true;for(var f of FILES)if(!await has(f[0])){all=false;break}

@@ -13,12 +13,12 @@ def put(a,b):
     F.append([b,os.path.getsize(a)])
 for p in('es-en','en-de','de-en','en-es'):
     for k in('model','lexicalShortlist','vocab'):put(f'{MT}m/{p}.{k}.gz',f'models/{p}.{k}.gz')
-put('pd.txt.gz','models/pron-de.gz');put('pe.txt.gz','models/pron-en.gz')
+put('pd.txt.gz','models/pron-de.gz');put('pe.txt.gz','models/pron-en.gz');shutil.copyfile('es.txt.gz',O+'palabras-es.gz')
 F.sort(key=lambda x:-x[1])
 w=open(MT+'w/translator-worker.js',encoding='utf8').read()
 a='WebAssembly.instantiateStreaming(response, {';assert a in w
 w=w.replace(a,'WebAssembly.instantiate(bytes, {').replace("const response = await self.fetch(new URL('./bergamot-translator-worker.wasm', self.location));","const bytes = await (await self.fetch(new URL('./bergamot-translator-worker.wasm', self.location))).arrayBuffer();")
-w=w.replace('workspace: 128','workspace: 64')
+w=w.replace('workspace: 128','workspace: 64').replace('beam-size: 1','beam-size: 5').replace('skip-cost: true','skip-cost: false')
 w=w.replace("    /**\n     * Frees up memory used by old translation model.",'''    async loadFromCache(cache, pair, base) {
         const c = await caches.open(cache);
         const rd = async k => {
@@ -74,9 +74,9 @@ body=f'''<main>
 <div id="v2" hidden><div id="bt"></div><button id="bu" hidden>Deshacer</button><div id="bo" aria-live="polite"></div><div id="b1" class="chips"></div><div id="b2"></div></div>
 <div id="v3" hidden><input id="fq" type="search" placeholder="Busca: baño, cuenta, tren…" aria-label="Buscar frase" autocomplete="off"><div id="fr"></div><div id="cats">{''.join(f'<details class="c" data-c="{i}"><summary><span>{c[0]}</span>{e(c[1])}<small>{sum(x["c"]==i for x in R)}</small></summary></details>' for i,c in enumerate(C))}{help_}<p class="cr">Motor de traducción: Bergamot y modelos de Mozilla Firefox (MPL 2.0). Pronunciación generada con eSpeak NG y wordfreq.</p></div></div>
 </main><nav><button data-v="v1" aria-pressed="true">Traducir</button><button data-v="v2" aria-pressed="false">Armar frase</button><button data-v="v3" aria-pressed="false">Frases</button></nav><div id="big"></div>'''
-p=f'''<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Traductor</title><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Traductor"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="#0b6b58"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-192.png"><style>{css}</style></head><body>{body}<script>{conv}</script><script>{sw}</script><script>{app}</script></body></html>'''
+p=f'''<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Traductor</title><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Traductor"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="#0b6b58"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-192.png"><style>{css}</style></head><body>{body}<script>{conv}</script><script>{sw}</script><script>{open('spell.js',encoding='utf8').read()}</script><script>{app}</script></body></html>'''
 open(O+'index.html','w',encoding='utf8').write(p)
-sh=['./','index.html','manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png','engine/worker.js','engine/bergamot-translator-worker.js','engine/bergamot-translator-worker.wasm']
+sh=['./','palabras-es.gz','index.html','manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png','engine/worker.js','engine/bergamot-translator-worker.js','engine/bergamot-translator-worker.wasm']
 v=hashlib.sha1((p+w).encode()).hexdigest()[:8]
 open(O+'sw.js','w').write(f'''const C='traductor-app-{v}',D='traductor-datos-{DV}',F={json.dumps(sh)};
 self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(F.map(f=>new Request(f,{{cache:'reload'}})))).then(()=>self.skipWaiting())));

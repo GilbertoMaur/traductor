@@ -1,4 +1,4 @@
-const C='traductor-app-989aad5b',D='traductor-datos-m1',F=["./", "index.html", "manifest.webmanifest", "icon-180.png", "icon-192.png", "icon-512.png", "engine/worker.js", "engine/bergamot-translator-worker.js", "engine/bergamot-translator-worker.wasm"];
+const C='traductor-app-838037f2',D='traductor-datos-m1',F=["./", "palabras-es.gz", "index.html", "manifest.webmanifest", "icon-180.png", "icon-192.png", "icon-512.png", "engine/worker.js", "engine/bergamot-translator-worker.js", "engine/bergamot-translator-worker.wasm"];
 self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(F.map(f=>new Request(f,{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('traductor-')&&x!==C&&x!==D).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{if(e.request.method!=='GET'||e.request.url.includes('/models/'))return;e.respondWith(caches.open(C).then(c=>c.match(e.request,{ignoreSearch:true})).then(r=>r||fetch(e.request).catch(()=>e.request.mode==='navigate'?caches.match('index.html'):Response.error())))});
